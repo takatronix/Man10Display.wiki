@@ -30,11 +30,11 @@
 `color=#000000`で、色を変えられます?
 ### {$変数}
 `内容{$変数}`と書くことで、変数をテキストに出せます
-### nocache
+### nocache?
 ???
-### noupdate
+### noupdate?
 ???
-### update
+### update?
 ???
 ## image
 `image "<画像のURL>" "パラメーター"`
@@ -50,13 +50,13 @@
 `stretch`で、画像を端まで引き伸ばせます
 ### dithering
 `dithering`???
-### transparent
+### transparent?
 ???
-### nocache
+### nocache?
 ???
-### noupdate
+### noupdate?
 ???
-### noclear
+### noclear?
 ???
 ## wait
 `wait <秒数>`
