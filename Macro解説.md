@@ -56,5 +56,9 @@ endloopを必ず書きましょう!
 `clear “パラメーター”`
 ### noupdate
 `clear “noupdate”`???
+## fill
+`fill <カラーコード(#000000)>`
+### カラーコード
+`fill “#000000”`と書くことで、白色でDisplayを塗りつぶせます(カラーコードは[ここ](https://www.google.com/search?q=%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%94%E3%83%83%E3%82%AB%E3%83%BC&rlz=1C9BKJA_enJP1055JP1055&oq=&gs_lcrp=EgZjaHJvbWUqCQgBECMYJxjqAjIHCAAQRRiwATIJCAEQIxgnGOoCMgkIAhAjGCcY6gIyCQgDECMYJxjqAjIJCAQQIxgnGOoCMgkIBRAjGCcY6gIyCQgGECMYJxjqAjIJCAcQIxgnGOoCMgkICBAjGCcY6gIyCQgJECMYJxjqAtIBCjM2OTY3MGowajeoAgmwAgE&hl=ja&sourceid=chrome-mobile&ie=UTF-8)で簡単に作れます
 ## polygon?
 ## circle?
