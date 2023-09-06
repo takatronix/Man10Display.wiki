@@ -72,6 +72,8 @@ endloopを必ず書きましょう!
 `clear “パラメーター”`
 ### noupdate
 `clear “noupdate”`???
+## line
+`line <1つ目の点のx> <1つ目の点のy> <2つ目の点のx> <2つ目の点のy>`
 ## fill
 `fill <カラーコード(#000000)>`
 ### カラーコード
@@ -97,5 +99,3 @@ endloopを必ず書きましょう!
 ### color?
 ### noupdate?
 ### update?
-## line
-`line <1つ目の点のx> <1つ目の点のy> <2つ目の点のx> <2つ目の点のy>`
