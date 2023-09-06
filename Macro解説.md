@@ -54,6 +54,7 @@ endloopを必ず書きましょう!
 `loop 30`で30回ループできます。指定しないとずっとループします。
 ## clear
 `clear “パラメーター”`
-### パラメーター調査中
+### noupdate
+`clear “noupdate”???`
 ## polygon?
 ## circle?
