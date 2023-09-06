@@ -55,6 +55,6 @@ endloopを必ず書きましょう!
 ## clear
 `clear “パラメーター”`
 ### noupdate
-`clear “noupdate”???`
+`clear “noupdate”`???
 ## polygon?
 ## circle?
