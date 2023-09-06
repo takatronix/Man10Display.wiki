@@ -32,8 +32,8 @@
 `内容{$変数}`と書くことで、変数をテキストに出せます
 ### nocache?
 ???
-### noupdate?
-???
+### noupdate
+`noupdate`パケットを送らない?
 ### update?
 ???
 ## image
@@ -56,8 +56,8 @@
 ???
 ### nocache?
 ???
-### noupdate?
-???
+### noupdate
+`noupdate`パケットを送らない?
 ### noclear?
 ???
 ## wait
@@ -89,7 +89,8 @@ endloopを必ず書きましょう!
 ### color
 `color=#000000`で、色を変えられます
 ### color?
-### noupdate?
+### noupdate
+`noupdate`パケットを送らない?
 ### update?
 ## circle
 `circle “パラメーター”`
@@ -103,7 +104,8 @@ endloopを必ず書きましょう!
 `fill`で、円を塗りつぶせます
 ### color
 `color=#000000`で、色を変えられます
-### noupdate?
+### noupdate
+`noupdate`パケットを送らない?
 ### update?
 ## rect
 `rect "パラメーター"`
@@ -123,3 +125,5 @@ endloopを必ず書きましょう!
 `message "内容"`
 ### カラーコード
 `§a`や`§1`などと書くことで、文字に色をつけれます。&だとダメっぽいです(§x§0§0§0§0§0§0とやると、カラーコード指定もできます)
+## refresh
+`refresh`
