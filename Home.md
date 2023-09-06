@@ -1,3 +1,3 @@
-Man10Display Macro Wikiへようこそ!
-プラグインの使い方、Macroの作り方をまとめました
+Man10Display Macro Wikiへようこそ!<br>
+プラグインの使い方、Macroの作り方をまとめました<br>
 まずは[これ](https://github.com/takatronix/Man10Display/wiki/Display%E3%81%AE%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95-%E8%A8%AD%E7%BD%AE%E6%96%B9%E6%B3%95) から見ることをお勧めします
