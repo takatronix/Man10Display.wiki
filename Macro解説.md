@@ -38,6 +38,8 @@
 ???
 ## image
 `image "<画像のURL>" "パラメーター"`
+### イメージフィルター
+[ここ](https://github.com/takatronix/Man10Display/wiki/%E7%94%BB%E5%83%8F%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC%E8%A7%A3%E8%AA%AC)を参照してください
 ### x
 `x=<x座標>`で、画像のx座標を指定できます
 ### y
