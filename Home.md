@@ -4,7 +4,8 @@ Man10Display Macro Wikiへようこそ!<br>
 # クイックスタート
 ## 0(サーバーの準備)
 ### Paperサーバーを作成する
-[ここ](https://api.papermc.io/v2/projects/paper/versions/1.19.3/builds/448/downloads/paper-1.19.3-448.jar)をクリックして、paperサーバーをダウンロードしましょう
+[ここ](https://api.papermc.io/v2/projects/paper/versions/1.19.3/builds/448/downloads/paper-1.19.3-448.jar)をクリックして、paperサーバーをダウンロードしましょう(1.19.3になってます)
+他のバージョンをダウンロードする際は、
 ## 1(プラグインの導入)
 ### プラグインのダウンロード
 [ここ](https://discord.com/channels/277712676371562496/772257501646290955/1148856856022892645)から、Man10Display,ProtocolLib,Man10CommonLibsをダウンロードしてください
