@@ -16,7 +16,7 @@
 `topCenter`
 `topRight`
 `bottomLeft`
-`bottomRight`
+`bottomCenter`
 `bottomRight`
 `bottom`
 `center`
@@ -87,10 +87,9 @@ endloopを必ず書きましょう!
 ## polygon
 `polygon “1つ目の点のx座標:1つ目の点のy座標,2つ目の点のx座標:2つ目の点のy座標,3つ目の点のx座標:3つ目の点のy座標" "パラメーター"
 ### fill
-`fill`と書くことで、Displayを塗りつぶせます
+`fill`と書くことで、三角形を塗りつぶせます
 ### color
 `color=#000000`で、色を変えられます
-### color?
 ### noupdate
 `noupdate`パケットを送らない?
 ### update?
