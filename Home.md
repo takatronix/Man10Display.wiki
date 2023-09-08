@@ -7,9 +7,9 @@ Man10Display Macro Wikiへようこそ!<br>
 [ここ](https://api.papermc.io/v2/projects/paper/versions/1.19.3/builds/448/downloads/paper-1.19.3-448.jar)をクリックして、paperサーバーをダウンロードしましょう(1.19.3になってます)
 他のバージョンをダウンロードする際は、[ここ](https://papermc.io/downloads/all)から入手してください
 ### Paperサーバーを起動する
-コマンドプロンプト(ターミナル)を開いてください
-cd <Paperを保存したディレクトリ>
-java -jar <ファイルの名前> nogui
+コマンドプロンプト(ターミナル)を開いてください<br>
+`cd <Paperを保存したディレクトリ>`<br>
+`java -jar <ファイルの名前> nogui`<br>
 で起動できるはず…?
 ### サーバーに参加する
 サーバーアドレス localhost で参加しましょう
