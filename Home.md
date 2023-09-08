@@ -22,4 +22,5 @@ Man10Display Macro Wikiへようこそ!<br>
 `/pl`で、読み込まれたか確認してください
 ## 2(Displayの設置)
 [ここ](https://github.com/takatronix/Man10Display/wiki/Display%E3%81%AE%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95-%E8%A8%AD%E7%BD%AE%E6%96%B9%E6%B3%95)を参照して、Displayを作成+設置してみましょう
-## 3(macroを書く)
+## 3(macroを書く+実行)
+[ここ](https://github.com/takatronix/Man10Display/wiki/Macro%E8%A7%A3%E8%AA%AC)を参照して、macroを書いてみましょう+実行してみましょう
