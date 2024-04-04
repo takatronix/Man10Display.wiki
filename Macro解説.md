@@ -7,6 +7,7 @@
 複数パラメーターを使用する際は、,で区切れます(x=0,y=0など)
 # Macroの実行方法
 `/md run <Display名> <Macro名>`で、書いたMacroを実行できます
+`/md stop <Display名>`で、実行中のMacroを停止できます
 ## text
 `text "内容(日本語不可)" "パラメーター"
 ### pos
